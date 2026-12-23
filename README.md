@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kcnithin80-cmd&label=Profile%20views&color=0e75b6&style=flat" alt="kcnithin80-cmd" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kcnithin80-cmd" alt="kcnithin80-cmd" /></a> </p>
-
 - 🔭 I’m currently working on **my portfolio website, learning web development, and building my system administration and cloud skills as a trainee at Don Bosco Skill Mission.**
 
 - 🌱 I’m currently learning **web development, AWS, networking and system administration.**
